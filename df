@@ -1,0 +1,30 @@
+[33mcommit 1c608a436774d15d29d31e2ad4e5ad02b499b861[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Merge: 0ed421f c6eea19
+Author: Arty <jernovoi.artemie@gmail.com>
+Date:   Sun Dec 7 21:04:19 2025 +0200
+
+    Merge branch 'nff-branch'
+
+[33mcommit 0ed421f308e32c545b46e1916524615c212ffc17[m
+Author: Arty <jernovoi.artemie@gmail.com>
+Date:   Sun Dec 7 21:04:06 2025 +0200
+
+    Commit pe master pentru nff
+
+[33mcommit c6eea19b0866efe8dc411ce4803533f17abc9361[m[33m ([m[1;32mnff-branch[m[33m)[m
+Author: Arty <jernovoi.artemie@gmail.com>
+Date:   Sun Dec 7 21:01:10 2025 +0200
+
+    Adaug un fisier ca sa testez non-fast-forward
+
+[33mcommit 8e7ddda3fcd326890261fb963d82a20ca4406a07[m[33m ([m[1;32mthird[m[33m)[m
+Author: Arty <jernovoi.artemie@gmail.com>
+Date:   Sun Dec 7 20:50:19 2025 +0200
+
+    Am adaugat un fisier text pentru a testa branchul third
+
+[33mcommit 29af604cbacd971946cafb93d1b10f89a15bfd81[m[33m ([m[1;32msecond[m[33m)[m
+Author: Arty <jernovoi.artemie@gmail.com>
+Date:   Sun Dec 7 17:03:10 2025 +0200
+
+    Primul commit din cerintele laboratorului
